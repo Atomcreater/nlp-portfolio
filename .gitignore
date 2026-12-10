@@ -7,3 +7,5 @@ __pycache__/
 .DS_Store
 *.sqlite3*
 *.log
+
+/nlp-sentiment/results/model/model.safetensors

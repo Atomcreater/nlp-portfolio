@@ -32,9 +32,12 @@ python train.py --data data --checkpoint base --output results-reproduced
 
 Пустые, слишком длинные или некорректные запросы получают HTTP 422. Предел составляют 2 000 символов и 64 токена вместе со служебными токенами. Confidence — значение softmax для выбранного класса.
 
+После клонирования соберите сохранённые веса командой `python3 restore_weights.py` из папки `nlp-sentiment`. Скрипт проверяет SHA-256 и создаёт `results/model/model.safetensors`.
+
 Из папки проекта:
 
 ```sh
+python3 restore_weights.py
 docker build -t bert-tiny-sentiment:1.0.0 .
 docker run --rm -p 127.0.0.1:18080:8000 bert-tiny-sentiment:1.0.0
 ```
