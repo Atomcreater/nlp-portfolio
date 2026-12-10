@@ -1,0 +1,52 @@
+[
+  {
+    "case": "ready",
+    "status": 200,
+    "response": {
+      "status": "ready",
+      "model": "bert-tiny-sst2"
+    }
+  },
+  {
+    "case": "positive",
+    "status": 200,
+    "response": {
+      "model": "bert-tiny-sst2",
+      "label": "POSITIVE",
+      "confidence": 0.9749885201454163
+    }
+  },
+  {
+    "case": "negative",
+    "status": 200,
+    "response": {
+      "model": "bert-tiny-sst2",
+      "label": "NEGATIVE",
+      "confidence": 0.9539126753807068
+    }
+  },
+  {
+    "case": "blank",
+    "status": 422
+  },
+  {
+    "case": "missing",
+    "status": 422
+  },
+  {
+    "case": "invalid_type",
+    "status": 422
+  },
+  {
+    "case": "character_limit",
+    "status": 422
+  },
+  {
+    "case": "token_limit",
+    "status": 422
+  },
+  {
+    "case": "openapi",
+    "status": 200
+  }
+]

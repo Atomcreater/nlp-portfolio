@@ -1,0 +1,58 @@
+{
+  "dataset": "stanfordnlp/sst2",
+  "checkpoint": "prajjwal1/bert-tiny@6f75de8b60a9f8a2fdf7b69cbd86d9e64bcb3837",
+  "data_sha256": {
+    "train.parquet": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09",
+    "validation.parquet": "fb00fe008f6828f86ba2beda8415a4cf5da0c884f21c5f238c87131b5aa19529"
+  },
+  "train_examples": 6000,
+  "heldout_examples": 872,
+  "train_labels": {
+    "1": 3383,
+    "0": 2617
+  },
+  "heldout_labels": {
+    "1": 444,
+    "0": 428
+  },
+  "seed": 42,
+  "device": "cpu",
+  "epochs": 4,
+  "learning_rate": 5e-05,
+  "max_length": 64,
+  "batch_size": 32,
+  "train_loss": [
+    0.6326022148132324,
+    0.4700135290622711,
+    0.38129836320877075,
+    0.3227384388446808
+  ],
+  "tfidf_logreg": {
+    "accuracy": 0.7603211009174312,
+    "macro_f1": 0.7579113062306144,
+    "confusion_matrix": [
+      [
+        288,
+        140
+      ],
+      [
+        69,
+        375
+      ]
+    ]
+  },
+  "bert_tiny": {
+    "accuracy": 0.786697247706422,
+    "macro_f1": 0.7863724730910873,
+    "confusion_matrix": [
+      [
+        326,
+        102
+      ],
+      [
+        84,
+        360
+      ]
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!requirements-api.txt
+!api.py
+!results/
+!results/model/
+!results/model/**
